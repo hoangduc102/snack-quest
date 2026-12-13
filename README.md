@@ -19,3 +19,11 @@ npm start
 ```
 
 Open `http://localhost:3000` in your browser.
+
+## Docker
+
+```bash
+docker build -t snack-quest .
+docker run --rm -p 3000:3000 snack-quest
+```
+
