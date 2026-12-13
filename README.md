@@ -23,6 +23,12 @@ Open `http://localhost:3000` in your browser.
 ## Docker
 
 ```bash
+docker compose up --build
+```
+
+Or build and run directly with Docker:
+
+```bash
 docker build -t snack-quest .
 docker run --rm -p 3000:3000 snack-quest
 ```
